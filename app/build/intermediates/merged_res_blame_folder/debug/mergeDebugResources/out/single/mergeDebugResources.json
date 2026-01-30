@@ -1,7 +1,7 @@
 [
     {
-        "merged": "com.example.androidgame.app-debug-28:/drawable_character_select_border.xml.flat",
-        "source": "com.example.androidgame.app-main-30:/drawable/character_select_border.xml"
+        "merged": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-debug-28:\\drawable_tech_background_with_logo.xml.flat",
+        "source": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-main-30:\\drawable\\tech_background_with_logo.xml"
     },
     {
         "merged": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-debug-28:\\layout_activity_login.xml.flat",
@@ -14,10 +14,6 @@
     {
         "merged": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-debug-28:\\drawable_login.png.flat",
         "source": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-main-30:\\drawable\\login.png"
-    },
-    {
-        "merged": "com.example.androidgame.app-debug-28:/drawable_tech_button.xml.flat",
-        "source": "com.example.androidgame.app-main-30:/drawable/tech_button.xml"
     },
     {
         "merged": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-debug-28:\\drawable_top.png.flat",
@@ -36,24 +32,12 @@
         "source": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-main-30:\\drawable\\tech_edittext.xml"
     },
     {
-        "merged": "com.example.androidgame.app-debug-28:/layout_activity_character_select.xml.flat",
-        "source": "com.example.androidgame.app-main-30:/layout/activity_character_select.xml"
-    },
-    {
-        "merged": "com.example.androidgame.app-debug-28:/drawable_tech_background_with_logo.xml.flat",
-        "source": "com.example.androidgame.app-main-30:/drawable/tech_background_with_logo.xml"
-    },
-    {
         "merged": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-debug-28:\\layout_activity_character_select.xml.flat",
         "source": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-main-30:\\layout\\activity_character_select.xml"
     },
     {
         "merged": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-debug-28:\\drawable_male_avatar_front.png.flat",
         "source": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-main-30:\\drawable\\male_avatar_front.png"
-    },
-    {
-        "merged": "com.example.androidgame.app-debug-28:/drawable_tech_edittext.xml.flat",
-        "source": "com.example.androidgame.app-main-30:/drawable/tech_edittext.xml"
     },
     {
         "merged": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-debug-28:\\drawable_male_avatar_side.png.flat",
@@ -70,10 +54,6 @@
     {
         "merged": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-debug-28:\\anim_tech_pulse.xml.flat",
         "source": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-main-30:\\anim\\tech_pulse.xml"
-    },
-    {
-        "merged": "com.example.androidgame.app-debug-28:/layout_activity_map.xml.flat",
-        "source": "com.example.androidgame.app-main-30:/layout/activity_map.xml"
     },
     {
         "merged": "C:\\Users\\31545\\.gradle\\daemon\\8.13\\com.example.androidgame.app-debug-28:\\layout_activity_map.xml.flat",

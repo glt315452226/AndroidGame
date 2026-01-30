@@ -3122,6 +3122,7 @@ id auto
 id autoComplete
 id autoCompleteToEnd
 id autoCompleteToStart
+id backgroundImage
 id barrier
 id baseline
 id beginOnFirstDraw
@@ -3135,6 +3136,7 @@ id bounceEnd
 id bounceStart
 id buttonBack
 id buttonConfirm
+id buttonContainer
 id buttonDown
 id buttonLeft
 id buttonLogin
@@ -3291,6 +3293,7 @@ id linearLayoutControls
 id linearLayoutGender
 id listMode
 id list_item
+id loginContainer
 id m3_side_sheet
 id marquee
 id masked

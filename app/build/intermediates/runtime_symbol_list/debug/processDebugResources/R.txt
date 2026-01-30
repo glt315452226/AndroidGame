@@ -3121,6 +3121,7 @@ int id auto 0x7f080053
 int id autoComplete 0x7f080054
 int id autoCompleteToEnd 0x7f080055
 int id autoCompleteToStart 0x7f080056
+int id backgroundImage 0x7f08020e
 int id barrier 0x7f080057
 int id baseline 0x7f080058
 int id beginOnFirstDraw 0x7f080059
@@ -3134,6 +3135,7 @@ int id bounceEnd 0x7f080060
 int id bounceStart 0x7f080061
 int id buttonBack 0x7f080062
 int id buttonConfirm 0x7f080063
+int id buttonContainer 0x7f080210
 int id buttonDown 0x7f080064
 int id buttonLeft 0x7f080065
 int id buttonLogin 0x7f080066
@@ -3290,6 +3292,7 @@ int id linearLayoutControls 0x7f0800fd
 int id linearLayoutGender 0x7f0800fe
 int id listMode 0x7f0800ff
 int id list_item 0x7f080100
+int id loginContainer 0x7f08020f
 int id m3_side_sheet 0x7f080101
 int id marquee 0x7f080102
 int id masked 0x7f080103

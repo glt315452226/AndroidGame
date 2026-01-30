@@ -2,7 +2,7 @@
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:state_pressed="true">
         <shape android:shape="rectangle">
-            <solid android:color="@color/tech_dark_blue" />
+            <solid android:color="#DD000000" />
             <stroke
                 android:width="3dp"
                 android:color="@color/tech_primary" />
@@ -11,7 +11,7 @@
     </item>
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="@color/tech_background" />
+            <solid android:color="#BB000000" />
             <stroke
                 android:width="2dp"
                 android:color="@color/tech_primary" />
