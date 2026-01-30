@@ -1,0 +1,87 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.androidgame"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\31545\.gradle\caches\8.13\transforms\552f2e1b9fdfd30015801c7c789c05b9\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.androidgame.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\31545\.gradle\caches\8.13\transforms\552f2e1b9fdfd30015801c7c789c05b9\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\31545\.gradle\caches\8.13\transforms\552f2e1b9fdfd30015801c7c789c05b9\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.androidgame.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\31545\.gradle\caches\8.13\transforms\552f2e1b9fdfd30015801c7c789c05b9\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\31545\.gradle\caches\8.13\transforms\552f2e1b9fdfd30015801c7c789c05b9\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:4:5-19:19
+18        android:allowBackup="true"
+18-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] C:\Users\31545\.gradle\caches\8.13\transforms\552f2e1b9fdfd30015801c7c789c05b9\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="true"
+22        android:label="@string/app_name"
+22-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:6:9-41
+23        android:supportsRtl="true"
+23-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:7:9-35
+24        android:testOnly="true"
+25        android:theme="@style/Theme.AndroidGame" >
+25-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:8:9-49
+26        <activity
+26-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:9:9-15:20
+27            android:name="com.example.androidgame.ui.login.LoginActivity"
+27-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:9:19-80
+28            android:exported="true" >
+28-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:9:81-104
+29            <intent-filter>
+29-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:10:13-14:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:11:17-69
+30-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:11:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:13:17-77
+32-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:13:27-74
+33            </intent-filter>
+34        </activity>
+35        <activity android:name="com.example.androidgame.CharacterSelectActivity" />
+35-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:16:9-84
+35-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:16:19-81
+36        <activity android:name="com.example.androidgame.GameActivity" />
+36-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:17:9-73
+36-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:17:19-70
+37        <activity android:name="com.example.androidgame.MapActivity" />
+37-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:18:9-72
+37-->E:\trae_work\AndroidGame\app\src\main\AndroidManifest.xml:18:19-69
+38
+39        <provider
+39-->[androidx.emoji2:emoji2:1.2.0] C:\Users\31545\.gradle\caches\8.13\transforms\6be7a736ea2ccc37e216583c405ff20f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+40            android:name="androidx.startup.InitializationProvider"
+40-->[androidx.emoji2:emoji2:1.2.0] C:\Users\31545\.gradle\caches\8.13\transforms\6be7a736ea2ccc37e216583c405ff20f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+41            android:authorities="com.example.androidgame.androidx-startup"
+41-->[androidx.emoji2:emoji2:1.2.0] C:\Users\31545\.gradle\caches\8.13\transforms\6be7a736ea2ccc37e216583c405ff20f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+42            android:exported="false" >
+42-->[androidx.emoji2:emoji2:1.2.0] C:\Users\31545\.gradle\caches\8.13\transforms\6be7a736ea2ccc37e216583c405ff20f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+43            <meta-data
+43-->[androidx.emoji2:emoji2:1.2.0] C:\Users\31545\.gradle\caches\8.13\transforms\6be7a736ea2ccc37e216583c405ff20f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+44                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+44-->[androidx.emoji2:emoji2:1.2.0] C:\Users\31545\.gradle\caches\8.13\transforms\6be7a736ea2ccc37e216583c405ff20f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+45                android:value="androidx.startup" />
+45-->[androidx.emoji2:emoji2:1.2.0] C:\Users\31545\.gradle\caches\8.13\transforms\6be7a736ea2ccc37e216583c405ff20f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+46            <meta-data
+46-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\31545\.gradle\caches\8.13\transforms\f085e8d76a3b31b3d1865d26fc311e3b\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+47                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+47-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\31545\.gradle\caches\8.13\transforms\f085e8d76a3b31b3d1865d26fc311e3b\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+48                android:value="androidx.startup" />
+48-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\31545\.gradle\caches\8.13\transforms\f085e8d76a3b31b3d1865d26fc311e3b\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+49        </provider>
+50    </application>
+51
+52</manifest>

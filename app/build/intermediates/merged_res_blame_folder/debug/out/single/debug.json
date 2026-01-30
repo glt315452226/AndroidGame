@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.androidgame.app-merged_res-15:/layout_activity_character_select.xml.flat",
+        "source": "com.example.androidgame.app-main-17:/layout/activity_character_select.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-merged_res-15:/layout_activity_game.xml.flat",
+        "source": "com.example.androidgame.app-main-17:/layout/activity_game.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-merged_res-15:/drawable_character_select_border.xml.flat",
+        "source": "com.example.androidgame.app-main-17:/drawable/character_select_border.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-merged_res-15:/layout_activity_map.xml.flat",
+        "source": "com.example.androidgame.app-main-17:/layout/activity_map.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-merged_res-15:/layout_activity_login.xml.flat",
+        "source": "com.example.androidgame.app-main-17:/layout/activity_login.xml"
+    }
+]
