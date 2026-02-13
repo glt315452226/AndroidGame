@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 网格背景 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFE0E0E0" />
+        </shape>
+    </item>
+    <!-- 白色方块 -->
+    <item
+        android:left="0dp"
+        android:top="0dp"
+        android:right="25dp"
+        android:bottom="25dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+    <!-- 淡黄色方块 -->
+    <item
+        android:left="25dp"
+        android:top="0dp"
+        android:right="50dp"
+        android:bottom="25dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFF0E68C" />
+        </shape>
+    </item>
+    <!-- 灰色方块 -->
+    <item
+        android:left="0dp"
+        android:top="25dp"
+        android:right="25dp"
+        android:bottom="50dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFC0C0C0" />
+        </shape>
+    </item>
+    <!-- 淡黄色方块 -->
+    <item
+        android:left="25dp"
+        android:top="25dp"
+        android:right="50dp"
+        android:bottom="50dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFF0E68C" />
+        </shape>
+    </item>
+</layer-list>

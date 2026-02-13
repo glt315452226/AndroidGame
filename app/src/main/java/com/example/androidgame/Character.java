@@ -1,6 +1,7 @@
 package com.example.androidgame;
 
 import java.io.Serializable;
+import java.util.List;
 
 public class Character implements Serializable {
     private String name;
@@ -14,6 +15,11 @@ public class Character implements Serializable {
     private int spirit;
     private int x;
     private int y;
+    private Map map;
+    private List<PathFinder.Node> path;
+    private int pathIndex;
+    private long lastMoveTime;
+    private int moveSpeed; // 移动速度，毫秒每步
 
     // 构造方法，初始化默认属性值
     public Character(String name, String gender) {
@@ -30,6 +36,19 @@ public class Character implements Serializable {
         // 初始化坐标，默认在地图中心
         this.x = 50;
         this.y = 50;
+        this.map = null;
+        this.path = null;
+        this.pathIndex = 0;
+        this.lastMoveTime = 0;
+        this.moveSpeed = 200; // 默认移动速度：200毫秒每步
+    }
+    
+    public void setMap(Map map) {
+        this.map = map;
+    }
+    
+    public Map getMap() {
+        return map;
     }
 
     // Getter方法
@@ -167,28 +186,98 @@ public class Character implements Serializable {
     }
 
     // 移动方法
-    public void moveUp() {
-        if (y > 0) {
-            y--;
+    public boolean moveUp() {
+        int newY = y - 1;
+        if (map == null) {
+            if (newY >= 0) {
+                y = newY;
+                onMoveSuccess();
+                return true;
+            }
+        } else {
+            if (map.canMove(x, y, x, newY)) {
+                y = newY;
+                onMoveSuccess();
+                return true;
+            } else {
+                onMoveFailed();
+            }
         }
+        return false;
     }
 
-    public void moveDown() {
-        if (y < 99) {
-            y++;
+    public boolean moveDown() {
+        int newY = y + 1;
+        if (map == null) {
+            if (newY < 100) {
+                y = newY;
+                onMoveSuccess();
+                return true;
+            }
+        } else {
+            if (map.canMove(x, y, x, newY)) {
+                y = newY;
+                onMoveSuccess();
+                return true;
+            } else {
+                onMoveFailed();
+            }
         }
+        return false;
     }
 
-    public void moveLeft() {
-        if (x > 0) {
-            x--;
+    public boolean moveLeft() {
+        int newX = x - 1;
+        if (map == null) {
+            if (newX >= 0) {
+                x = newX;
+                onMoveSuccess();
+                return true;
+            }
+        } else {
+            if (map.canMove(x, y, newX, y)) {
+                x = newX;
+                onMoveSuccess();
+                return true;
+            } else {
+                onMoveFailed();
+            }
         }
+        return false;
     }
 
-    public void moveRight() {
-        if (x < 99) {
-            x++;
+    public boolean moveRight() {
+        int newX = x + 1;
+        if (map == null) {
+            if (newX < 100) {
+                x = newX;
+                onMoveSuccess();
+                return true;
+            }
+        } else {
+            if (map.canMove(x, y, newX, y)) {
+                x = newX;
+                onMoveSuccess();
+                return true;
+            } else {
+                onMoveFailed();
+            }
         }
+        return false;
+    }
+    
+    // 移动成功回调
+    private void onMoveSuccess() {
+        // 这里可以添加移动成功的响应，比如播放移动音效、更新动画状态等
+        // 简化版本：仅在日志中打印
+        android.util.Log.d("Character", "Move successful to (" + x + ", " + y + ")");
+    }
+    
+    // 移动失败回调
+    private void onMoveFailed() {
+        // 这里可以添加移动失败的响应，比如播放碰撞音效、显示碰撞动画等
+        // 简化版本：仅在日志中打印
+        android.util.Log.d("Character", "Move failed at (" + x + ", " + y + ")");
     }
 
     // 检查坐标是否在地图范围内
@@ -221,6 +310,75 @@ public class Character implements Serializable {
         return spirit + intelligence / 3;
     }
 
+    // 获取位置坐标的方法
+    public int[] getPosition() {
+        return new int[]{x, y};
+    }
+
+    // 自动寻路相关方法
+    public void setPath(List<PathFinder.Node> path) {
+        this.path = path;
+        this.pathIndex = 0;
+        this.lastMoveTime = System.currentTimeMillis();
+    }
+    
+    public boolean updateMovement() {
+        if (path == null || pathIndex >= path.size()) {
+            return false;
+        }
+        
+        long currentTime = System.currentTimeMillis();
+        if (currentTime - lastMoveTime < moveSpeed) {
+            return true;
+        }
+        
+        // 移动到下一个节点
+        PathFinder.Node nextNode = path.get(pathIndex);
+        int dx = nextNode.x - x;
+        int dy = nextNode.y - y;
+        
+        boolean moved = false;
+        if (dx > 0) {
+            moved = moveRight();
+        } else if (dx < 0) {
+            moved = moveLeft();
+        } else if (dy > 0) {
+            moved = moveDown();
+        } else if (dy < 0) {
+            moved = moveUp();
+        }
+        
+        if (moved) {
+            pathIndex++;
+            lastMoveTime = currentTime;
+        }
+        
+        // 检查是否到达路径终点
+        if (pathIndex >= path.size()) {
+            path = null;
+            return false;
+        }
+        
+        return true;
+    }
+    
+    public boolean isMoving() {
+        return path != null && pathIndex < path.size();
+    }
+    
+    public void stopMoving() {
+        path = null;
+        pathIndex = 0;
+    }
+    
+    public void setMoveSpeed(int speed) {
+        this.moveSpeed = speed;
+    }
+    
+    public int getMoveSpeed() {
+        return moveSpeed;
+    }
+    
     @Override
     public String toString() {
         return "Character{" +

@@ -7,156 +7,255 @@
     android:background="@color/tech_background"
     tools:context=".MapActivity">
 
-    <TextView
-        android:id="@+id/textViewTitle"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="游戏地图"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:textColor="@color/tech_primary"
+    <!-- 上方区域：占屏幕高度的三分之二，用于显示地图内容 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/upperSection"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/lowerSection"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHeight_percent="0.6667">
 
-    <TextView
-        android:id="@+id/textViewCharacterInfo"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="16dp"
-        android:layout_marginEnd="16dp"
-        android:background="@drawable/character_select_border"
-        android:padding="16dp"
-        android:text="角色信息"
-        android:textSize="16sp"
-        android:textColor="@color/tech_text_secondary"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textViewTitle" />
-
-    <TextView
-        android:id="@+id/textViewCoordinates"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="8dp"
-        android:layout_marginEnd="16dp"
-        android:background="@drawable/character_select_border"
-        android:padding="16dp"
-        android:text="当前坐标：X: 0, Y: 0"
-        android:textSize="16sp"
-        android:textColor="@color/tech_primary"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textViewCharacterInfo" />
-
-    <View
-        android:id="@+id/viewMap"
-        android:layout_width="0dp"
-        android:layout_height="300dp"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="16dp"
-        android:layout_marginEnd="16dp"
-        android:background="@drawable/character_select_border"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textViewCoordinates" />
-
-    <TextView
-        android:id="@+id/textViewMapInfo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:text="100×100 游戏地图"
-        android:textSize="14sp"
-        android:textColor="@color/tech_text_secondary"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/viewMap" />
-
-    <LinearLayout
-        android:id="@+id/linearLayoutControls"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="32dp"
-        android:layout_marginTop="32dp"
-        android:layout_marginEnd="32dp"
-        android:orientation="vertical"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textViewMapInfo">
-
-        <LinearLayout
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:gravity="center"
-            android:orientation="horizontal">
+            android:layout_marginTop="16dp"
+            android:text="游戏地图"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/tech_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
-            <Button
-                android:id="@+id/buttonUp"
-                android:layout_width="80dp"
-                android:layout_height="60dp"
-                android:background="@drawable/tech_button"
-                android:text="↑"
-                android:textColor="@color/tech_primary"
-                android:textSize="24sp" />
-
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/textViewCharacterInfo"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:gravity="center"
-            android:orientation="horizontal">
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/character_select_border"
+            android:padding="16dp"
+            android:text="角色信息"
+            android:textSize="16sp"
+            android:textColor="@color/tech_text_secondary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewTitle" />
 
-            <Button
-                android:id="@+id/buttonLeft"
-                android:layout_width="80dp"
-                android:layout_height="60dp"
-                android:background="@drawable/tech_button"
-                android:text="←"
-                android:textColor="@color/tech_primary"
-                android:textSize="24sp" />
+        <TextView
+            android:id="@+id/textViewCoordinates"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/character_select_border"
+            android:padding="16dp"
+            android:text="当前坐标：X: 0, Y: 0"
+            android:textSize="16sp"
+            android:textColor="@color/tech_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewCharacterInfo" />
 
-            <Button
-                android:id="@+id/buttonDown"
-                android:layout_width="80dp"
-                android:layout_height="60dp"
-                android:background="@drawable/tech_button"
-                android:text="↓"
-                android:textColor="@color/tech_primary"
-                android:textSize="24sp" />
+        <!-- 地图视口容器 -->
+        <RelativeLayout
+            android:id="@+id/mapViewport"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            android:clipChildren="true"
+            android:clipToPadding="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewCoordinates">
 
-            <Button
-                android:id="@+id/buttonRight"
-                android:layout_width="80dp"
-                android:layout_height="60dp"
-                android:background="@drawable/tech_button"
-                android:text="→"
-                android:textColor="@color/tech_primary"
-                android:textSize="24sp" />
+            <!-- 地图容器 -->
+            <RelativeLayout
+                android:id="@+id/mapContainer"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipChildren="true"
+                android:clipToPadding="true">
 
-        </LinearLayout>
+                <!-- 地图区域 -->
+                <View
+                    android:id="@+id/viewMap"
+                    android:layout_width="187.5dp"
+                    android:layout_height="125dp"
+                    android:background="@drawable/map_background" />
 
-    </LinearLayout>
+                <!-- 人物位置标记 -->
+                <View
+                    android:id="@+id/characterMarker"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:layout_marginStart="93.75dp"
+                    android:layout_marginTop="62.5dp"
+                    android:background="@drawable/character_marker" />
 
-    <Button
-        android:id="@+id/buttonBack"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="32dp"
-        android:layout_marginTop="32dp"
-        android:layout_marginEnd="32dp"
-        android:layout_marginBottom="32dp"
-        android:background="@drawable/tech_button"
-        android:text="返回游戏主界面"
-        android:textColor="@color/tech_neon_blue"
-        android:textSize="16sp"
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/textViewMapInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="500×1000 游戏地图"
+            android:textSize="14sp"
+            android:textColor="@color/tech_text_secondary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/viewMap" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- 下方区域：占屏幕高度的三分之一，用于放置操作按键和属性面板 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lowerSection"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/linearLayoutControls" />
+        app:layout_constraintTop_toBottomOf="@+id/upperSection"
+        app:layout_constraintHeight_percent="0.3333">
+
+        <!-- 操作按键 -->
+        <LinearLayout
+            android:id="@+id/linearLayoutControls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/buttonUp"
+                    android:layout_width="80dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/tech_button"
+                    android:text="↑"
+                    android:textColor="@color/tech_primary"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/buttonLeft"
+                    android:layout_width="80dp"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="16dp"
+                    android:background="@drawable/tech_button"
+                    android:text="←"
+                    android:textColor="@color/tech_primary"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/buttonDown"
+                    android:layout_width="80dp"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="16dp"
+                    android:background="@drawable/tech_button"
+                    android:text="↓"
+                    android:textColor="@color/tech_primary"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/buttonRight"
+                    android:layout_width="80dp"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="16dp"
+                    android:background="@drawable/tech_button"
+                    android:text="→"
+                    android:textColor="@color/tech_primary"
+                    android:textSize="24sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- 属性展示面板 -->
+        <LinearLayout
+            android:id="@+id/linearLayoutAttributes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/character_select_border"
+            android:orientation="vertical"
+            android:padding="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/linearLayoutControls">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="角色属性"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/tech_primary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="等级: 1"
+                android:textColor="@color/tech_text_secondary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="生命值: 100/100"
+                android:textColor="@color/tech_text_secondary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="攻击力: 10"
+                android:textColor="@color/tech_text_secondary" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/buttonBack"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/tech_button"
+            android:text="返回游戏主界面"
+            android:textColor="@color/tech_neon_blue"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/linearLayoutAttributes" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
