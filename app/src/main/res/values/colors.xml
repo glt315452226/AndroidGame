@@ -1,21 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- 未来科技风格颜色 - 优化版 -->
-    <color name="tech_background">#FF1A1E27</color>
-    <color name="tech_primary">#FF00FFFF</color>
-    <color name="tech_secondary">#FF9D00FF</color>
-    <color name="tech_accent">#FF00FF9D</color>
-    <color name="tech_neon_blue">#FF00BFFF</color>
-    <color name="tech_neon_purple">#FFBF00FF</color>
-    <color name="tech_neon_cyan">#FF00FFCC</color>
-    <color name="tech_dark_blue">#FF2A2E37</color>
-    <color name="tech_dark_purple">#FF392A47</color>
-    <color name="tech_light">#FFE0E0E0</color>
-    <color name="tech_error">#FFFF4444</color>
-    <color name="tech_card">#FF2A2E37</color>
-    <color name="tech_surface">#FF3A3E47</color>
-    <color name="tech_text_primary">#FFFFFFFF</color>
-    <color name="tech_text_secondary">#FFB0BEC5</color>
+    <!-- 自然风格颜色 -->
+    <color name="app_background">#FFF5F5F5</color>
+    <color name="app_primary">#FF4CAF50</color>
+    <color name="app_secondary">#FF795548</color>
+    <color name="app_accent">#FFFF9800</color>
+    <color name="app_dark">#FF333333</color>
+    <color name="app_light">#FFE0E0E0</color>
+    <color name="app_error">#FFF44336</color>
+    <color name="app_card">#FFFFFFFF</color>
+    <color name="app_surface">#FFFFFFF0</color>
+    <color name="app_text_primary">#FF333333</color>
+    <color name="app_text_secondary">#FF757575</color>
+    <color name="app_border">#FFBDBDBD</color>
     
     <!-- 保留原有颜色兼容性 -->
     <color name="purple_200">#FFBB86FC</color>

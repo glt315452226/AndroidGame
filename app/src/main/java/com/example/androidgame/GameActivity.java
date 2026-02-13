@@ -6,15 +6,19 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import com.example.androidgame.ui.login.LoginActivity;
 
 public class GameActivity extends AppCompatActivity {
 
-    private Button buttonPlay;
-    private Button buttonSettings;
-    private Button buttonLogout;
+    private Button buttonStartBattle;
+    private Button buttonInfo;
+    private Button buttonBag;
+    private Button buttonMap;
+    private Button buttonSkills;
+    private Button buttonGems;
     private Character character;
 
     @Override
@@ -30,58 +34,116 @@ public class GameActivity extends AppCompatActivity {
 
         initViews();
         setupListeners();
+        updateCharacterInfo();
     }
 
     private void initViews() {
-        buttonPlay = findViewById(R.id.buttonPlay);
-        buttonSettings = findViewById(R.id.buttonSettings);
-        buttonLogout = findViewById(R.id.buttonLogout);
+        buttonStartBattle = findViewById(R.id.buttonStartBattle);
+        buttonInfo = findViewById(R.id.buttonInfo);
+        buttonBag = findViewById(R.id.buttonBag);
+        buttonMap = findViewById(R.id.buttonMap);
+        buttonSkills = findViewById(R.id.buttonSkills);
+        buttonGems = findViewById(R.id.buttonGems);
     }
 
     private void setupListeners() {
-        buttonPlay.setOnClickListener(new View.OnClickListener() {
+        buttonStartBattle.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                handlePlayGame();
+                handleStartBattle();
             }
         });
 
-        buttonSettings.setOnClickListener(new View.OnClickListener() {
+        buttonInfo.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                handleSettings();
+                handleInfo();
             }
         });
 
-        buttonLogout.setOnClickListener(new View.OnClickListener() {
+        buttonBag.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                handleLogout();
+                handleBag();
+            }
+        });
+
+        buttonMap.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                handleMap();
+            }
+        });
+
+        buttonSkills.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                handleSkills();
+            }
+        });
+
+        buttonGems.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                handleGems();
             }
         });
     }
 
-    private void handlePlayGame() {
+    private void updateCharacterInfo() {
+        if (character != null) {
+            TextView textViewCharacterName = findViewById(R.id.textViewCharacterName);
+            TextView textViewCharacterLevel = findViewById(R.id.textViewCharacterLevel);
+            TextView textViewCharacterStats = findViewById(R.id.textViewCharacterStats);
+            
+            if (textViewCharacterName != null) {
+                textViewCharacterName.setText("角色: " + character.getName());
+            }
+            
+            if (textViewCharacterLevel != null) {
+                textViewCharacterLevel.setText("等级: 140级");
+            }
+            
+            if (textViewCharacterStats != null) {
+                String stats = "生命: 3.74万\n攻击: 3916\n防御: 3614\n移速: 85\n暴击: 42.00%\n暴伤: 260.00%";
+                textViewCharacterStats.setText(stats);
+            }
+        }
+    }
+
+    private void handleStartBattle() {
+        // 开始战斗逻辑
+        Toast.makeText(this, "开始战斗！", Toast.LENGTH_SHORT).show();
+    }
+
+    private void handleInfo() {
+        // 信息功能逻辑
+        Toast.makeText(this, "角色信息", Toast.LENGTH_SHORT).show();
+    }
+
+    private void handleBag() {
+        // 背包功能逻辑
+        Toast.makeText(this, "背包系统", Toast.LENGTH_SHORT).show();
+    }
+
+    private void handleMap() {
         // 跳转到游戏地图界面
         if (character != null) {
             Intent intent = new Intent(GameActivity.this, MapActivity.class);
             intent.putExtra("character", character);
             startActivity(intent);
         } else {
-            Toast.makeText(this, getString(R.string.error_character_not_found), Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "角色信息不存在", Toast.LENGTH_SHORT).show();
         }
     }
 
-    private void handleSettings() {
-        // 设置功能逻辑
-        Toast.makeText(this, getString(R.string.message_settings_in_progress), Toast.LENGTH_SHORT).show();
-        // 这里可以添加设置页面的打开逻辑
+    private void handleSkills() {
+        // 技能功能逻辑
+        Toast.makeText(this, "技能系统", Toast.LENGTH_SHORT).show();
     }
 
-    private void handleLogout() {
-        // 退出登录逻辑
-        Intent intent = new Intent(GameActivity.this, LoginActivity.class);
-        startActivity(intent);
-        finish(); // 关闭当前游戏页面
+    private void handleGems() {
+        // 宝石功能逻辑
+        Toast.makeText(this, "宝石系统", Toast.LENGTH_SHORT).show();
     }
 }

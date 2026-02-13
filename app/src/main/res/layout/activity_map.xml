@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/tech_background"
+    android:background="@color/app_background"
     tools:context=".MapActivity">
 
     <!-- 上方区域：占屏幕高度的三分之二，用于显示地图内容 -->
@@ -26,7 +26,7 @@
             android:text="游戏地图"
             android:textSize="24sp"
             android:textStyle="bold"
-            android:textColor="@color/tech_primary"
+            android:textColor="@color/app_primary"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
@@ -38,11 +38,12 @@
             android:layout_marginStart="16dp"
             android:layout_marginTop="16dp"
             android:layout_marginEnd="16dp"
-            android:background="@drawable/character_select_border"
+            android:background="@color/app_card"
+            android:elevation="2dp"
             android:padding="16dp"
             android:text="角色信息"
             android:textSize="16sp"
-            android:textColor="@color/tech_text_secondary"
+            android:textColor="@color/app_text_secondary"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/textViewTitle" />
@@ -54,11 +55,12 @@
             android:layout_marginStart="16dp"
             android:layout_marginTop="8dp"
             android:layout_marginEnd="16dp"
-            android:background="@drawable/character_select_border"
+            android:background="@color/app_card"
+            android:elevation="2dp"
             android:padding="16dp"
             android:text="当前坐标：X: 0, Y: 0"
             android:textSize="16sp"
-            android:textColor="@color/tech_primary"
+            android:textColor="@color/app_primary"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/textViewCharacterInfo" />
@@ -115,7 +117,7 @@
             android:layout_marginTop="8dp"
             android:text="500×1000 游戏地图"
             android:textSize="14sp"
-            android:textColor="@color/tech_text_secondary"
+            android:textColor="@color/app_text_secondary"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/viewMap" />
@@ -154,9 +156,9 @@
                     android:id="@+id/buttonUp"
                     android:layout_width="80dp"
                     android:layout_height="60dp"
-                    android:background="@drawable/tech_button"
+                    android:backgroundTint="@color/app_primary"
                     android:text="↑"
-                    android:textColor="@color/tech_primary"
+                    android:textColor="@color/white"
                     android:textSize="24sp" />
 
                 <Button
@@ -164,9 +166,9 @@
                     android:layout_width="80dp"
                     android:layout_height="60dp"
                     android:layout_marginStart="16dp"
-                    android:background="@drawable/tech_button"
+                    android:backgroundTint="@color/app_primary"
                     android:text="←"
-                    android:textColor="@color/tech_primary"
+                    android:textColor="@color/white"
                     android:textSize="24sp" />
 
                 <Button
@@ -174,9 +176,9 @@
                     android:layout_width="80dp"
                     android:layout_height="60dp"
                     android:layout_marginStart="16dp"
-                    android:background="@drawable/tech_button"
+                    android:backgroundTint="@color/app_primary"
                     android:text="↓"
-                    android:textColor="@color/tech_primary"
+                    android:textColor="@color/white"
                     android:textSize="24sp" />
 
                 <Button
@@ -184,9 +186,9 @@
                     android:layout_width="80dp"
                     android:layout_height="60dp"
                     android:layout_marginStart="16dp"
-                    android:background="@drawable/tech_button"
+                    android:backgroundTint="@color/app_primary"
                     android:text="→"
-                    android:textColor="@color/tech_primary"
+                    android:textColor="@color/white"
                     android:textSize="24sp" />
 
             </LinearLayout>
@@ -201,7 +203,8 @@
             android:layout_marginStart="16dp"
             android:layout_marginTop="16dp"
             android:layout_marginEnd="16dp"
-            android:background="@drawable/character_select_border"
+            android:background="@color/app_card"
+            android:elevation="2dp"
             android:orientation="vertical"
             android:padding="16dp"
             app:layout_constraintEnd_toEndOf="parent"
@@ -214,28 +217,28 @@
                 android:text="角色属性"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:textColor="@color/tech_primary" />
+                android:textColor="@color/app_primary" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:text="等级: 1"
-                android:textColor="@color/tech_text_secondary" />
+                android:textColor="@color/app_text_secondary" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="生命值: 100/100"
-                android:textColor="@color/tech_text_secondary" />
+                android:textColor="@color/app_text_secondary" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="攻击力: 10"
-                android:textColor="@color/tech_text_secondary" />
+                android:textColor="@color/app_text_secondary" />
 
         </LinearLayout>
 
@@ -247,9 +250,9 @@
             android:layout_marginTop="16dp"
             android:layout_marginEnd="32dp"
             android:layout_marginBottom="16dp"
-            android:background="@drawable/tech_button"
+            android:backgroundTint="@color/app_primary"
             android:text="返回游戏主界面"
-            android:textColor="@color/tech_neon_blue"
+            android:textColor="@color/white"
             android:textSize="16sp"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"

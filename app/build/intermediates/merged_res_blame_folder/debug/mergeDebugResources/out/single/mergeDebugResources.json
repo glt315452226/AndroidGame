@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_character_select_border.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/character_select_border.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_map_pattern.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/map_pattern.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_character_marker.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/character_marker.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_map_background.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/map_background.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_tech_button.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/tech_button.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_cao2.png.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/cao2.png"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_male_avatar_front.png.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/male_avatar_front.png"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_login.png.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/login.png"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_cao3.png.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/cao3.png"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_male_avatar_side.png.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/male_avatar_side.png"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/anim_tech_pulse.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/anim/tech_pulse.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/layout_activity_game.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/layout/activity_game.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/layout_activity_character_select.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/layout/activity_character_select.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_female_avatar_side.png.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/female_avatar_side.png"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_tech_background_with_logo.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/tech_background_with_logo.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_map_tiles.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/map_tiles.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_tech_edittext.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/tech_edittext.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/layout_activity_login.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_female_avatar_front.png.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/female_avatar_front.png"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/drawable_cao1.png.flat",
+        "source": "com.example.androidgame.app-main-30:/drawable/cao1.png"
+    },
+    {
+        "merged": "com.example.androidgame.app-debug-28:/layout_activity_map.xml.flat",
+        "source": "com.example.androidgame.app-main-30:/layout/activity_map.xml"
+    }
+]

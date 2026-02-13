@@ -4,21 +4,8 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/app_background"
     tools:context=".ui.login.LoginActivity">
-
-    <!-- 背景图片 -->
-    <ImageView
-        android:id="@+id/backgroundImage"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:src="@drawable/login"
-        android:scaleType="centerCrop"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-
 
     <!-- 登录功能容器 -->
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -38,11 +25,7 @@
             android:text="@string/title_login"
             android:textSize="24sp"
             android:textStyle="bold"
-            android:textColor="@color/white"
-            android:shadowColor="@color/black"
-            android:shadowDx="2"
-            android:shadowDy="2"
-            android:shadowRadius="4"
+            android:textColor="@color/app_primary"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
@@ -52,12 +35,13 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:background="@drawable/tech_edittext"
+            android:background="@color/app_card"
+            android:elevation="2dp"
             android:hint="@string/hint_username"
             android:inputType="text"
             android:padding="16dp"
             android:text="admin"
-            android:textColor="@color/tech_text_primary"
+            android:textColor="@color/app_text_primary"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintHorizontal_bias="0.5"
             app:layout_constraintStart_toStartOf="parent"
@@ -69,12 +53,13 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginBottom="24dp"
-            android:background="@drawable/tech_edittext"
+            android:background="@color/app_card"
+            android:elevation="2dp"
             android:hint="@string/hint_password"
             android:inputType="textPassword"
             android:padding="16dp"
             android:text="123456"
-            android:textColor="@color/tech_text_primary"
+            android:textColor="@color/app_text_primary"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintHorizontal_bias="0.5"
             app:layout_constraintStart_toStartOf="parent"
@@ -97,9 +82,9 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="16dp"
-                android:background="@drawable/tech_button"
+                android:backgroundTint="@color/app_primary"
                 android:text="@string/button_login"
-                android:textColor="@color/tech_primary"
+                android:textColor="@color/white"
                 android:textSize="16sp"
                 app:layout_constraintEnd_toStartOf="@+id/buttonRegister"
                 app:layout_constraintTop_toTopOf="parent" />
@@ -108,9 +93,9 @@
                 android:id="@+id/buttonRegister"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:background="@drawable/tech_button"
+                android:backgroundTint="@color/app_primary"
                 android:text="@string/button_register"
-                android:textColor="@color/tech_neon_blue"
+                android:textColor="@color/white"
                 android:textSize="16sp"
                 app:layout_constraintStart_toEndOf="@+id/buttonLogin"
                 app:layout_constraintTop_toTopOf="parent" />
@@ -121,7 +106,7 @@
             android:id="@+id/textViewError"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/tech_error"
+            android:textColor="@color/app_error"
             android:visibility="gone"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintHorizontal_bias="0.5"
